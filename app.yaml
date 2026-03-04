@@ -1,0 +1,9 @@
+command: ["streamlit", "run", "app.py", "--server.port", "8080", "--server.headless", "true"]
+
+env:
+  - name: GENIE_SPACE_ID
+    valueFrom: genie-space          # set via App resource config in Databricks UI
+
+resources:
+  - name: genie-space
+    description: "Genie space for natural language data querying"
